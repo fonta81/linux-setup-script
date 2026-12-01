@@ -3,6 +3,15 @@
 
 
 # 14. Antigravity CLI
+
+# install_antigravity: Esta función instala la CLI de Antigravity.
+# Primero, muestra un encabezado indicando que se está instalando la herramienta. 
+# Luego, informa que se instalará como el usuario real para que el binario 'agy' quede en su directorio HOME.
+# Utiliza 'curl' para descargar e instalar la CLI desde la URL proporcionada.
+# Si la instalación es exitosa, verifica si el comando 'agy' está disponible para el usuario real o si el archivo ejecutable existe en el directorio .
+# local/bin del usuario.
+# Si todo es correcto, indica que la instalación fue exitosa; de lo contrario, muestra un mensaje de error.
+
 install_antigravity() {
   header "Instalando Antigravity CLI"
   info "Se instala como $REAL_USER para que el binario 'agy' quede en su HOME."

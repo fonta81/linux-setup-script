@@ -1,3 +1,4 @@
+
 #!/usr/bin/env bash
 # Funciones de instalación y verificación de la herramienta.
 
@@ -184,7 +185,5 @@ ensure_brew() {
 
 
 check_brew() {
-  # Sin la ruta en el mensaje a propósito: status_w es 34 y el prefijo
-  # (/home/linuxbrew/.linuxbrew) desbordaría la caja.
   brew_installed && echo -e "${GREEN}Instalado${NC}" || echo -e "${RED}No instalado${NC}"
 }

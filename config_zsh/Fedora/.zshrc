@@ -61,7 +61,7 @@ alias y="yazi"
 alias gg="lazygit"
 alias n="nvim"
 alias nn="gio open ."
-alias co="code ."
+alias co="codium ."
 
 # pokemon
 alias pk="pokemon-colorscripts -r --no-title"
@@ -69,11 +69,12 @@ alias pkk="clear && pokemon-colorscripts --no-title -n "
 alias pkkex="clear && pokemon-colorscripts --no-title -n excadrill"
 alias pkkgen="clear && pokemon-colorscripts --no-title -n gengar"
 
-# niri
+# directory shortcuts
 alias nir="cd ~/.config/niri/"
 
-# zsh
+# editor shortcuts
 alias nz="nvim ~/.zshrc"
+alias nv="nvim ~/.config/nvim"
 
 # Fedora
 alias update="sudo dnf upgrade --refresh"

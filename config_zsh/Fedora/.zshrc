@@ -71,10 +71,10 @@ alias pkkgen="clear && pokemon-colorscripts --no-title -n gengar"
 
 # directory shortcuts
 alias nir="cd ~/.config/niri/"
+alias nv="cd ~/.config/nvim"
 
 # editor shortcuts
 alias nz="nvim ~/.zshrc"
-alias nv="nvim ~/.config/nvim"
 
 # Fedora
 alias update="sudo dnf upgrade --refresh"
